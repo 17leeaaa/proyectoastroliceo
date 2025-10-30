@@ -1,0 +1,38 @@
+---
+export interface Props {
+  title: string;
+  date: string;
+  datetime: string;
+  category: string;
+  src: string;
+  tags?: string[];
+}
+
+const { title, date, datetime, category, src = title, tags = [] } = Astro.props;
+---
+
+<article class=" font-open m-10 px-4 py-12 bg-white/[0.8] rounded-lg shadow-md mt-30">
+  <header>
+    <h1 class="text-4xl font-bold mb-4">
+      {title}
+    </h1>
+    <p class="text-gray-600 text-sm mb-2">
+      <time datetime={datetime}>{date}</time> &bull; Categoría: <span class="font-semibold text-accent">
+        {category}
+      </span>
+    </p>
+    <img src={src} class="mx-auto" />
+  </header>
+
+  <section class="max-w-none mt-10">
+    <slot />
+
+    {tags.length > 0 && (
+      <p class="mt-10">
+        {tags.map((tag) => (
+          <span class="mr-2">{tag}</span>
+        ))}
+      </p>
+    )}
+  </section>
+</article>

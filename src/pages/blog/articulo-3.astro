@@ -1,0 +1,62 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import Articulo from "../../components/BlogArticulosComponent.astro";
+import Image from "./src/assets/images/articulos/imgi_3_PORTADA_thumb_5q4yvqur.jpg";
+---
+
+<Layout>
+  <Articulo
+    title="Un viaje por el universo en el Planetario del Liceo Aytue"
+    date="10 de Septiembre, 2025"
+    datetime="2024-09-10"
+    category="Planetario"
+    src={Image.src}
+    tags={[
+      "#LiceoAytue",
+      "#Planetario",
+      "#SistemaSolar",
+      "#AprenderEsDivertido",
+      "#Ciencia",
+      "#Chiloé",
+    ]}
+  >
+    <p>
+      Durante esta semana, los cursos de 3° a 5° básico tuvieron la oportunidad
+      de visitar el Planetario de nuestro Liceo Aytue, actividad con la que se
+      dio cierre a la unidad del Sistema Solar trabajada en clases.
+    </p>
+
+    <p class="mt-10 mb-10">
+      Actividades como esta reflejan nuestro compromiso de entregar una
+      educación significativa y enriquecedora, donde cada aprendizaje se
+      convierte en una experiencia inolvidable para nuestros estudiantes.
+    </p>
+
+    <iframe
+      src="https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Fliceo.aytue%2Fvideos%2F756110764070583%2F&show_text=false&width=476&t=0"
+      width="476"
+      height="476"
+      style="border:none;overflow:hidden"
+      scrolling="no"
+      frameborder="0"
+      allowfullscreen="true"
+      allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
+      class="mx-auto mt-10 bg-white"
+    >
+    </iframe>
+
+    <nav class="mt-12 flex justify-between text-primary font-semibold">
+      <a href="/noticias" class="hover:text-secondary transition-colors"
+        >&larr; Volver al Blog</a
+      >
+      <a
+        href="/blog/articulo-2"
+        class="ml-150 hover:text-secondary transition-colors"
+        >&larr; Artículo anterior</a
+      >
+      <a href="/blog/articulo-4" class="hover:text-secondary transition-colors"
+        >Siguiente artículo &rarr;</a
+      >
+    </nav>
+  </Articulo>
+</Layout>

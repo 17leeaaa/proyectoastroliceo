@@ -1,0 +1,105 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import Articulo from "../../components/BlogArticulosComponent.astro";
+import Image from "./src/assets/images/articulos/imgi_2_PORTADA_thumb_tupjymx1.jpg";
+---
+
+<Layout>
+  <Articulo
+    title="Celebrando nuestras tradiciones"
+    date="10 de Septiembre, 2025"
+    datetime="2025-09-10"
+    category="Fiestas Patrias"
+    src= {Image.src}
+    tags={[
+      "#LiceoAytue",
+      "#FiestasPatrias",
+      "#BailesTipicos",
+      "#Tradiciones",
+      "#Chiloé",
+    ]}
+  >
+    <p>
+      La mañana del 09 de septiembre de 2025, se dieron inicio a las muestras de
+      bailes típicos en el marco de la celebración de nuestras Fiestas Patrias. <br
+      />
+      A primera hora, fueron los estudiantes del primer bloque (Pre Kinder a 3° Básico)
+      quienes se lucieron con sus presentaciones artísticas, llenando de color, música
+      y alegría el escenario.
+    </p>
+
+    <iframe
+      src="https://www.facebook.com/plugins/video.php?height=314&href=https%3A%2F%2Fwww.facebook.com%2Fliceo.aytue%2Fvideos%2F1424532095321440%2F&show_text=false&width=560&t=0"
+      width="560"
+      height="314"
+      style="border:none;overflow:hidden"
+      scrolling="no"
+      frameborder="0"
+      allowfullscreen="true"
+      allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
+      class="mx-auto py-5 bg-white"
+    >
+    </iframe>
+
+    <p class="mt-10 mb-10">
+      Alumnos y alumnas de enseñanza media, se lucieron con sus presentaciones
+      artísticas, llenando de color, música y alegría el escenario. Padres y
+      apoderados disfrutaron con orgullo de cada punto artístico, valorando el
+      entusiasmo y dedicación de sus hijos e hijas.
+    </p>
+
+    <iframe
+      src="https://www.facebook.com/plugins/video.php?height=314&href=https%3A%2F%2Fwww.facebook.com%2Fliceo.aytue%2Fvideos%2F2164694110683356%2F&show_text=false&width=560&t=0"
+      width="560"
+      height="314"
+      style="border:none;overflow:hidden"
+      scrolling="no"
+      frameborder="0"
+      allowfullscreen="true"
+      allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
+      class="mx-auto py-5 bg-white"
+    >
+    </iframe>
+
+    <p class="mt-10 mb-10">
+      Alumnos y alumnas de 4to básico a 8vo básico, se lucieron con sus
+      presentaciones artísticas, llenando de color, música y alegría el
+      escenario. Padres y apoderados disfrutaron con orgullo de cada punto
+      artístico, valorando el entusiasmo y dedicación de sus hijos e hijas
+    </p>
+
+    <iframe
+      src="https://www.facebook.com/plugins/video.php?height=314&href=https%3A%2F%2Fwww.facebook.com%2Fliceo.aytue%2Fvideos%2F804332988765780%2F&show_text=false&width=560&t=0"
+      width="560"
+      height="314"
+      style="border:none;overflow:hidden"
+      scrolling="no"
+      frameborder="0"
+      allowfullscreen="true"
+      allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
+      class="mx-auto py-5 bg-white"
+    >
+    </iframe>
+
+    <p class="mt-10 mb-10">
+      <strong
+        >¡Una hermosa jornada que da inicio a nuestras celebraciones
+        dieciocheras!</strong
+      >
+    </p>
+
+    <nav class="mt-12 flex justify-between text-primary font-semibold">
+      <a href="/noticias" class="hover:text-secondary transition-colors"
+        >&larr; Volver al Blog</a
+      >
+      <a
+        href="/blog/articulo-1"
+        class="ml-150 hover:text-secondary transition-colors"
+        >&larr; Artículo anterior</a
+      >
+      <a href="/blog/articulo-3" class="hover:text-secondary transition-colors"
+        >Siguiente artículo &rarr;</a
+      >
+    </nav>
+  </Articulo>
+</Layout>

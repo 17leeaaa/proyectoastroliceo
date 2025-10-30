@@ -1,0 +1,59 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import Articulo from "../../components/BlogArticulosComponent.astro";
+import Image from "./src/assets/images/articulos/imgi_1_PORTADA_thumb_xjmy1i72.jpg";
+---
+
+<Layout>
+  <Articulo
+    title="Convenio en acción: Liceo Aytue y Universidad de Los Lagos"
+    date="12 de Septiembre, 2025"
+    datetime="2025-09-12"
+    category="Universidad de los Lagos"
+    src= {Image.src}
+    tags={[
+      "#LiceoAytue",
+      "#UniversidadDeLosLagos",
+      "#PracticaProfesional",
+      "#ConvenioColaborativo",
+      "#universidaddeloslagos",
+    ]}
+  >
+    <p>
+      Esta semana, la profesora de la Universidad de Los Lagos Catalina Sánchez
+      llegó junto a estudiantes en práctica de Técnico Deportivo de 2° año,
+      quienes se integran a nuestro liceo en el marco del convenio colaborativo
+      entre ambas instituciones.
+    </p>
+    <p class="mt-10 mb-10">
+      Como parte de su práctica temprana, los y las estudiantes podrán
+      fortalecer y aplicar las herramientas adquiridas en el transcurso de su
+      carrera, aportando con entusiasmo y dedicación al aprendizaje de nuestros
+      alumnos y alumnas.
+    </p>
+    <p class="mt-10 mb-10">
+      En la ocasión, fueron recibidos por nuestro Inspector General Pablo
+      Labraña, el Coordinador de Extraescolar Jorge Ruiz y el Director del Liceo
+      Aytue, Pedro Velásquez, quienes dieron la bienvenida a esta valiosa
+      instancia de colaboración.
+    </p>
+    <iframe
+      src="https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fliceo.aytue%2Fposts%2F3359085727576332&show_text=true&width=500"
+      width="500"
+      height="613"
+      style="border:none;overflow:hidden"
+      scrolling="no"
+      frameborder="0"
+      allowfullscreen="true"
+      allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
+      class="mx-auto bg-white mt-10"></iframe>
+    <nav class="mt-12 flex justify-between text-primary font-semibold">
+      <a href="/noticias" class="hover:text-secondary transition-colors"
+        >&larr; Volver al Blog</a
+      >
+      <a href="/blog/articulo-2" class="hover:text-secondary transition-colors"
+        >Siguiente artículo &rarr;</a
+      >
+    </nav>
+  </Articulo>
+</Layout>

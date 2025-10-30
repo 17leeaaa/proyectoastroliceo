@@ -1,0 +1,89 @@
+---
+import Layout from "../layouts/Layout.astro"
+import ArticleCard from "../components/ArticulosNoticiasComponent.astro";
+
+const articles = [
+  {
+    href: "../blog/articulo-1.html",
+    src: "src/assets/images/articulos/imgi_1_PORTADA_thumb_xjmy1i72.jpg",
+    category: "Universidad de los Lagos",
+    categoryBgClass: "bg-blue-600",
+    date: "12 de Septiembre, 2025",
+    datetime: "2025-09-12",
+    title: "Convenio en acción: Liceo Aytue y Universidad de Los Lagos",
+    description: "Esta semana, la profesora de la Universidad de Los Lagos Catalina Sánchez llegó junto a estudiantes en práctica de Técnico Deportivo de 2° año...",
+  },
+  {
+    href: "../blog/articulo-2.html",
+    src: "src/assets/images/articulos/imgi_2_PORTADA_thumb_tupjymx1.jpg",
+    category: "Fiestas Patrias",
+    categoryBgClass: "bg-purple-500",
+    date: "10 de Septiembre, 2025",
+    datetime: "2025-09-10",
+    title: "Celebrando nuestras tradiciones",
+    description: "Esta mañana, 09 de septiembre de 2025, dimos inicio a las muestras de bailes típicos en el marco de la celebración de nuestras Fiestas Patrias.",
+  },
+  {
+    href: "../blog/articulo-3.html",
+    src: "src/assets/images/articulos/imgi_3_PORTADA_thumb_5q4yvqur.jpg",
+    category: "Planetario",
+    categoryBgClass: "bg-green-500",
+    date: "10 de Septiembre, 2025",
+    datetime: "2025-09-10",
+    title: "Un viaje por el universo en el Planetario del Liceo Aytue",
+    description: "Durante esta semana, los cursos de 3° a 5° básico tuvieron la oportunidad de visitar el Planetario de nuestro Liceo Aytue...",
+  },
+  {
+    href: "../blog/articulo-4.html",
+    src: "src/assets/images/articulos/imgi_4_PORTADA_thumb_0lhgtq2v.jpg",
+    category: "Universidad de los Lagos",
+    categoryBgClass: "bg-blue-600",
+    date: "10 de Septiembre, 2025",
+    datetime: "2025-09-10",
+    title: "Visita a la Universidad de Los Lagos – Castro, Chiloé",
+    description: "Nuestros estudiantes de 4° Medio HC y TP participaron en una enriquecedora visita a la Universidad de Los Lagos.",
+  },
+  {
+    href: "../blog/articulo-5.html",
+    src: "src/assets/images/articulos/imgi_5_PORTADA_thumb_6u7thkfp.jpg",
+    category: "Exposición",
+    categoryBgClass: "bg-orange-500",
+    date: "10 de Septiembre, 2025",
+    datetime: "2025-09-10",
+    title: "EXPO CEDUC – Castro, Chiloé",
+    description: "Nuestros estudiantes de 4° Medio HC y TP participaron en la EXPO CEDUC, realizada en el Centro de Formación Técnica CEDUC de Castro.",
+  },
+  {
+    href: "../blog/articulo-6.html",
+    src: "src/assets/images/articulos/imgi_6_PORTADA_thumb_4rw7za6t.jpg",
+    category: "Feria Educacional",
+    categoryBgClass: "bg-indigo-500",
+    date: "10 de Septiembre, 2025",
+    datetime: "2025-09-10",
+    title: "Feria Educacional Superior – Castro, Chiloé",
+    description: "Nuestros estudiantes de 4° Medio HC y TP participaron en la Feria Educacional Superior realizada en el Liceo Politécnico de Castro.",
+  }
+];
+---
+<Layout>
+  <main>
+    <section class="container mx-auto px-4 py-16 mt-25">
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        
+        {articles.map(article => (
+          <ArticleCard
+            href={article.href}
+            src={article.src}
+            category={article.category}
+            categoryBgClass={article.categoryBgClass}
+            date={article.date}
+            datetime={article.datetime}
+            title={article.title}
+            description={article.description}
+          />
+        ))}
+
+      </div>
+    </section>
+  </main>
+</Layout>

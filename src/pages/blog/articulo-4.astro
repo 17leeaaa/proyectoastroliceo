@@ -1,0 +1,50 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import Articulo from "../../components/BlogArticulosComponent.astro";
+import Image from "./src/assets/images/articulos/imgi_4_PORTADA_thumb_0lhgtq2v.jpg";
+---
+<Layout>
+  <Articulo
+  title="Visita a la Universidad de Los Lagos – Castro, Chiloé"
+  date="10 de Septiembre, 2025"
+  datetime="2024-09-10"
+  category="Universidad de los Lagos"
+  src={Image.src}
+  tags={[
+    "#UniversidadDeLosLagos",
+    "#LiceoAytue",
+    "#Castro",
+    "#Chiloé",
+    "#Futuro"
+  ]}
+>
+  <p>
+    Nuestros estudiantes de 4° Medio HC y TP participaron en una enriquecedora visita a la Universidad de Los Lagos.
+    El objetivo fue orientar a los jóvenes a través de experiencias prácticas que complementen su formación académica, entregándoles herramientas que les permitan tomar decisiones informadas para su vida profesional.
+  </p>
+  <p class="mt-10 mb-10">
+    Esta es la tercera visita realizada durante el año, instancia en la que los estudiantes conocen las diferentes alternativas de educación superior y continúan explorando su futuro.
+  </p>
+  <p>
+    Como Liceo Aytue seguimos participando activamente en ferias y visitas educacionales, fortaleciendo los caminos hacia nuevas oportunidades.
+  </p>
+  
+  <iframe 
+    src="https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fliceo.aytue%2Fposts%2F3354987397986165&show_text=true&width=500" 
+    width="500" 
+    height="689" 
+    style="border:none;overflow:hidden" 
+    scrolling="no" 
+    frameborder="0" 
+    allowfullscreen="true" 
+    allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" 
+    class="mx-auto m-10 bg-white">
+  </iframe>
+
+  <nav class="mt-12 flex justify-between text-primary font-semibold">
+    <a href="../public/noticias.html" class="hover:text-secondary transition-colors">&larr; Volver al Blog</a>
+    <a href="articulo-2.html" class="ml-150 hover:text-secondary transition-colors">&larr; Artículo anterior</a>
+    <a href="articulo-5.html" class="hover:text-secondary transition-colors">Siguiente artículo &rarr;</a>
+  </nav>
+</Articulo>
+</Layout>

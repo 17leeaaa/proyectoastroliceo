@@ -1,0 +1,36 @@
+---
+import ArticuloNoticia from './ArticulosNoticiasComponent.astro';
+
+export interface Noticia {
+  href: string;
+  titulo: string;
+  autor: string;
+  fecha: string;
+  resumen: string;
+}
+
+export interface Props {
+  noticias: Noticia[];
+}
+
+const { noticias } = Astro.props;
+---
+
+<div>
+  <div>
+    {noticias.map(noticia => (
+      <ArticuloNoticia
+        href={noticia.href}
+        title={noticia.titulo}
+        date={noticia.fecha}
+        src="" 
+        category=""
+        categoryBgClass=""
+        datetime={noticia.fecha}
+        description={noticia.resumen}
+      >
+        {noticia.resumen}
+      </ArticuloNoticia>
+    ))}
+  </div>
+</div>
